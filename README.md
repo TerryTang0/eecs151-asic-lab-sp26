@@ -27,6 +27,7 @@ This repo contains my independent lab work of **UC Berkeley EECS 151: Introducti
 | [Lab 2](./lab2) | Timing Analysis and FIR Filter | Timing exercises, FIR filter implementation, adder-tree logic, and RTL simulation. |
 | [Lab 3](./lab3) | Logic Synthesis and Static Timing Analysis | GCD and divider designs, synthesis using Yosys/ABC, SKY130 standard-cell mapping, and STA. |
 | [Lab 4](./lab4) | Physical Design, Place & Route, GCD Coprocessor and ALU| FIFO-based GCD coprocessor, floorplanning, standard-cell placement, setup-timing optimization using OpenROAD and design and test ALU |
+| [Lab 5](./lab5) | SRAM-Based Dot-Product Accelerator | SystemVerilog RTL design, SRAM22 integration, Yosys synthesis, OpenROAD physical design, post-route STA, and floorplan area optimization. |
 
 
 ### Technology Library Differences
